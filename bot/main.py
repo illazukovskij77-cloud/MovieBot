@@ -9,4 +9,5 @@ bot.set_my_commands([
 ])
 
 print("Бот запущений! Зупинити: Ctrl+C")
+print("kukareku")
 bot.infinity_polling()
